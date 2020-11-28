@@ -28,7 +28,7 @@ L'écran étant beaucoup moins large, il est conseillé de tester son code sur c
 
 ### Mon Hello World en HTML 🌐 
 
-`<!DOCTYPE>`
+`<!DOCTYPE>`   
 `<html>`
 
 `</html>`
