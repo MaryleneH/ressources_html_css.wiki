@@ -26,4 +26,9 @@ Windows Phone --> IE/Edge mobile
 L'écran étant beaucoup moins large, il est conseillé de tester son code sur ces navigateurs. 
 ***
 
-### Mon Hello World en HTML 
+### Mon Hello World en HTML 🌐 
+
+`<!DOCTYPE>`
+`<html>`
+
+`</html>`
