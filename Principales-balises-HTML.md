@@ -3,7 +3,8 @@
 ## Balises pour organiser le texte  
 ## Balises pour créer des liens   
 
-Ecrire des pages Web, sans savoir faire de lien hyper-texte serait vraiment dommage ! 😆🤣    
+Ecrire des pages Web, sans savoir faire de lien hyper-texte serait vraiment dommage ! 😆🤣  
+**C'est l'essence même du WEB.**     
 
 la balise **`<a></a>`** est donc très importante car c'est grâce à elle que l'on peut :   
 * naviguer d'une page à l'autre   
