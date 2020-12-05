@@ -10,7 +10,8 @@ la balise **`<a></a>`** est donc très importante car c'est grâce à elle que l
 * naviguer d'un site à l'autre   
 * télécharger des fichiers depuis une page web  
 
-Dans l'attribut **`href`**, on va indiquer vers quelle page on veut renvoyer. (exemple : <a href = "https://www.insee.fr/fr/accueil">site insee</a>)
+Dans l'attribut **`href`**, on va indiquer vers quelle page on veut renvoyer.   
+(exemple : `<a href = "https://www.insee.fr/fr/accueil">site insee</a>` donnera <a href = "https://www.insee.fr/fr/accueil">site insee</a>)
 
 
 
