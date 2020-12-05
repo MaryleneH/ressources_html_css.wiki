@@ -28,6 +28,8 @@ L'écran étant beaucoup moins large, il est conseillé de tester son code sur c
 
 ### Mon Hello World en HTML 🌐 
 
+![bitmoji](https://sdk.bitmoji.com/render/panel/0fcf271b-429e-4b4d-843d-16dcd760d238-34d99585-49cf-4ff1-bdce-ee4ee11dd208-v1.png?transparent=1&palette=1&width=246)
+
 `<!DOCTYPE>`   
 `<html>`    
     `<head>`  
