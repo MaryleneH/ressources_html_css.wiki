@@ -43,5 +43,5 @@ Pour faire télécharger un fichier - c'est extrêmement simple ✔️
 
 ## Balise pour insérer une image   
 
-L'insertion d'une image se fait grâce à la balise `<img/>. Cette balise se trouve généralement à l'intérieur d'un paragraphe (et donc d'une balise `<p></p>`).
+L'insertion d'une image se fait grâce à la balise `<img/>`. Cette balise se trouve généralement à l'intérieur d'un paragraphe (et donc d'une balise `<p></p>`).    
 Depuis HTML5, la balise figure permet également d'afficher une image. (voir dans les fichiers exemple présents dans ce repo pour avoir une idée de comment cela s'écrit). 
