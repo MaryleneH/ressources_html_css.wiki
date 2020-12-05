@@ -44,7 +44,7 @@ L'écran étant beaucoup moins large, il est conseillé de tester son code sur c
 
 ***
 
-Les balises importantes :   
+Les balises importantes : 📗 🟢 🟢 
 * La balise `<DOCTYPE>` : balise indispensable, c'est elle qui précise que l'on a une feuille HTML   
 * La balise `<html></html>` : balise principale du code, elle englobe tout le contenu de la page html   
 * Les balises `<head></head> et <body></body>` : Dans la balise head, on va trouver les meta-informations sur la page html, ainsi que le titre de la page etc. Dans la balise body, on trouvera ce qui sera affiché à l'écran - et donc la majorité du code. 
