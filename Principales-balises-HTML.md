@@ -1,4 +1,4 @@
-# Principales balises HTML   
+# Mémento      
 
 ## Balises pour organiser le texte  
 
