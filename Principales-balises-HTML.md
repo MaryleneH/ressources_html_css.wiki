@@ -11,9 +11,18 @@ la balise **`<a></a>`** est donc très importante car c'est grâce à elle que l
 * naviguer d'un site à l'autre   
 * télécharger des fichiers depuis une page web  
 
-Dans l'attribut **`href`**, on va indiquer vers quelle page on veut renvoyer.   
+***
+
+L'un des principaux attributs est **`href`**.
+Cet attribut permet d'indiquer vers quelle page on veut renvoyer (la destination du lien).   
 (exemple : `<a href = "https://www.insee.fr/fr/accueil">site insee</a>` donnera <a href = "https://www.insee.fr/fr/accueil">site insee</a>)
 
+On peut également spécifier comme attributs : 
+- hreflang : langue de destination   
+- media : type de média pour lequel pour lequel le lien est prévu.   
+- type : le [MIME](https://fr.wikipedia.org/wiki/Multipurpose_Internet_Mail_Extensions) de la ressources de destination  
 
+Les élements contenus peuvent également être cliquable 👍 
+<a href ="https://www.insee.fr/fr/accueil ">![bitmoji](https://sdk.bitmoji.com/render/panel/3184fac1-45a0-4deb-ab70-35c81b789238-34d99585-49cf-4ff1-bdce-ee4ee11dd208-v1.png?transparent=1&palette=1&width=246)</a>
 
 
