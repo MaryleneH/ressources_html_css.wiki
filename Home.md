@@ -30,5 +30,15 @@ L'écran étant beaucoup moins large, il est conseillé de tester son code sur c
 
 `<!DOCTYPE>`   
 `<html>`
+`<html>`   
+    `<head>`  
+        `<meta charset="utf-8" />`
+        `<title>Titre</title>`
+    `</head>`
+
+    `<body>`
+        `<p>Hello World!!!</p>`
+    
+    `</body>`
 
 `</html>`
