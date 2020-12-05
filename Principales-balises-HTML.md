@@ -20,7 +20,12 @@ Cet attribut permet d'indiquer vers quelle page on veut renvoyer (la destination
 On peut également spécifier comme attributs : 
 - hreflang : langue de destination   
 - media : type de média pour lequel pour lequel le lien est prévu.   
-- type : le [MIME](https://fr.wikipedia.org/wiki/Multipurpose_Internet_Mail_Extensions) de la ressources de destination  
+- type : le [MIME](https://fr.wikipedia.org/wiki/Multipurpose_Internet_Mail_Extensions) de la ressources de destination
+- title : une info bulle avec le texte passé en paramètre de cet attribut apparaîtra
+- target = "_blank" : une autre page s'ouvrira lorsque l'on cliquera sur le lien
+
+Pour faire un lien commandant l'envoi d'un e-mail ✉️ 
+`<a href = "mailto:marylene.henry@gmail.com>envoyez moi un mail</a>` donnera <a href = "mailto:marylene.henry@gmail.com>envoyez moi un mail</a> 
 
 Les élements contenus peuvent également être cliquable 👍 
 <a href ="https://www.insee.fr/fr/accueil ">![bitmoji](https://sdk.bitmoji.com/render/panel/3184fac1-45a0-4deb-ab70-35c81b789238-34d99585-49cf-4ff1-bdce-ee4ee11dd208-v1.png?transparent=1&palette=1&width=246)</a>
