@@ -19,9 +19,9 @@ Quelques éditeurs utiles 👍
 Le navigateur est le programme qui nous permet de voir les sites web. Son travail est donc de lire le HTML et le CSS. Installer plusieurs navigateurs sur son ordinateur permet de tester si le code écrit est compatible avec ces différents navigateurs. Aujourd'hui les problèmes de compatibilité des navigateurs sont moins fréquents. 
 
 Les navigateurs sur mobile
-(iPhone --> Safari mobile, 
-Androïd --> Chrome mobile,
-Windows Phone --> IE/Edge mobile
+(iPhone --> Safari mobile,   
+Androïd --> Chrome mobile,   
+Windows Phone --> IE/Edge mobile)   
 
 L'écran étant beaucoup moins large, il est conseillé de tester son code sur ces navigateurs. 
 ***
