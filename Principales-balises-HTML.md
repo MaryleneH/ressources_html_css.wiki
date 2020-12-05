@@ -29,7 +29,7 @@ Pour faire un lien commandant l'envoi d'un e-mail ✉️
  
 
 Les élements contenus peuvent également être cliquable 👍 
-<a href ="https://www.insee.fr/fr/accueil " title = "Cliquez sur cette image pour voir !">![bitmoji](https://sdk.bitmoji.com/render/panel/3184fac1-45a0-4deb-ab70-35c81b789238-34d99585-49cf-4ff1-bdce-ee4ee11dd208-v1.png?transparent=1&palette=1&width=246)</a>
+<a href ="https://github.com/MaryleneH" title = "Cliquez sur cette image pour voir !">![bitmoji](https://sdk.bitmoji.com/render/panel/3184fac1-45a0-4deb-ab70-35c81b789238-34d99585-49cf-4ff1-bdce-ee4ee11dd208-v1.png?transparent=1&palette=1&width=246)</a>
 
 
 Pour faire télécharger un fichier - c'est extrêmement simple ✔️     
@@ -37,3 +37,8 @@ Pour faire télécharger un fichier - c'est extrêmement simple ✔️
 `href = "nom du fichier à télécharger"` : exemple : href ="mon_fichier.zip"
 
 
+***
+
+
+
+## Balise pour insérer une image
