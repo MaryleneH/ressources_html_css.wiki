@@ -1,2 +1,2 @@
  - [Home](https://github.com/MaryleneH/ressources_html_css/wiki)
- - Mémento des principales balises
+ - Mémento des principales balises HTML
