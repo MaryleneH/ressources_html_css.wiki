@@ -10,4 +10,4 @@
 AU MENU :   
 
  - [Mémento des principales balises HTML](https://github.com/MaryleneH/ressources_html_css/wiki/Principales-balises-HTML)
- - Mémento des principales balises CSS
+ - Mémento des principales propriétes CSS
