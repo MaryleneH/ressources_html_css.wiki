@@ -11,3 +11,5 @@ On peut écrire du CSS :
 * Dans un fichier `.css` (c'est la méthode recommandée car plus simple à maintenir)      
 * Dans l'entête (`<head>`) du fichier HTML   
 
+[Sélecteur CSS3](https://www.w3.org/Style/css3-selectors-updates/WD-css3-selectors-20010126.fr.html#selectors)
+
