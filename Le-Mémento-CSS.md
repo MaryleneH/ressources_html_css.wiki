@@ -13,3 +13,10 @@ On peut écrire du CSS :
 
 [Sélecteur CSS3](https://www.w3.org/Style/css3-selectors-updates/WD-css3-selectors-20010126.fr.html#selectors)
 
+## Choisir des fonts sympas   
+
+Plusieurs sites :   
+* [Fontsquirrel](https://www.fontsquirrel.com/)   
+* [DaFont](https://www.dafont.com/fr/)   
+
+
