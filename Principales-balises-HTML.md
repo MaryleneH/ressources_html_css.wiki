@@ -85,6 +85,7 @@ Pour cela, il suffit d'utiliser un attribut de la balise `<td></td>`
 
 
 ## Créer des formulaires    
+📄 📟 
 
 La balise `<form></form>` permet de définir un formulaire.    
 On peut définir un champ de saisie grâce à la balise `<input></input>`    
@@ -93,5 +94,5 @@ Quelques attributs intéressants :
 - `id` pour lier à la balise `<label></label>` (permet d'ajouter un titre au champ de saisie
 - `maxlength`pour indiquer le nombre de caractères maximum    
 - `placeholder` pour indiquer en grisé un exemple de champ de saisie    
-- `value`pour mettre une valeur par défaut     
+- `value` pour mettre une valeur par défaut     
 
