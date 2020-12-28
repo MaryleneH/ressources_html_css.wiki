@@ -25,7 +25,7 @@ On peut également spécifier comme attributs :
 - target = "_blank" : une autre page s'ouvrira lorsque l'on cliquera sur le lien
 
 Pour faire un lien commandant l'envoi d'un e-mail ✉️ 
-`<a href = "mailto:marylene.henry@gmail.com>envoyez moi un mail</a>` donnera <p><a href = "mailto:marylene.henry@gmail.com">envoyez moi un mail</a></p>   
+`<a href = "mailto:marylene.henry@gmail.com>envoyez moi un mail</a>` donnera <p><a href = "mailto:marylene.henry@gmail.com">envoyez moi un mail 📧 </a></p>   
  
 
 Les élements contenus peuvent également être cliquable 👍 
