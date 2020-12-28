@@ -51,7 +51,7 @@ Depuis HTML5, la balise figure permet également d'afficher une image. (voir dan
 
 ## Créer des tableaux   
 
-En `HTML`, il est possible de créer des tableaux simples ou complexes. 🔡 🧮    
+En `HTML`, il est possible de créer des **tableaux simples ou complexes**. 🔡 🧮    
 La balise `<table>` `</table> ` est la principale balise - puisqu'elle permet d'indiquer le début et la fin du tableau.     
 
 `<tr>``</tr>` indique le début de la ligne d'un tableau.   
@@ -74,6 +74,11 @@ Même si cela est déroutant, il est conseillé d'écrire ces balises dans l'ord
 et      
 - `<tbody></tbody>`    
 
-Enfin, il est possible de fusionner des cellules d'un tableau.     
+Enfin, il est possible de **fusionner des cellules** d'un tableau.     
+Pour cela, il suffit d'utiliser un attribut de la balise `<td></td>`      
+- pour la fusion de colonnes, on utilise l'attribut `colspan`    
+- pour la fusion de lignes, on utilise l'attribut `rowspan`    
+
+
 
 
