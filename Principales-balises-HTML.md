@@ -45,3 +45,8 @@ Pour faire télécharger un fichier - c'est extrêmement simple ✔️
 
 L'insertion d'une image se fait grâce à la balise `<img/>`. Cette balise se trouve généralement à l'intérieur d'un paragraphe (et donc d'une balise `<p></p>`).    
 Depuis HTML5, la balise figure permet également d'afficher une image. (voir dans les fichiers exemple présents dans ce repo pour avoir une idée de comment cela s'écrit). 
+
+## Créer des tableaux   
+
+En `HTML`, il est possible de créer des tableaux simples ou complexes. 
+La balise `<table>` `</table> ` est la principale balise - puisqu'elle permet d'indiquer le début et la fin du tableau.   
