@@ -118,3 +118,40 @@ C'est l'une des choses très appréciées en `HTML5` : la possibilité d'utilise
 Les balises importantes :    
 - `<audio></audio>` : pour ajouter une ressource audio    
 - `<video></video>`: pour une ressource vidéo    
+
+_Quelques principes simples à retenir :_    
+
+**Les formats audio** (MP3, AAC, OGG, WAV ....)    
+**Les formats vidéo** composé de  3 éléments (un format conteneur : MP4, AVI ..., un codec audio : MP3, AAC, OGG..., un codec vidéo : H.264, Ogg Theora ...)    
+Pour convertir un format vidéo --> [Miro Video](http://www.mirovideoconverter.com/)  
+
+**Pour l'audio **    
+
+`<audio src="musique.mp3"></audio>` 
+  
+les attributs intéressants :     
+- `controls`  : pour ajouter les boutons « Lecture », « Pause » et la barre de défilement     
+- `width`  : pour modifier la largeur de l'outil de lecture audio    
+- `loop`  :   la musique sera jouée en boucle 
+- `autoplay`  : la musique sera jouée dès le chargement de la page     
+
+Pour définir plusieurs formats (au cas où le navigateur ne lise pas un format)    
+
+`<audio controls>`    
+    `<source src="hype_home.mp3">`    
+    `<source src="hype_home.ogg">`    
+`</audio>`    
+
+**Pour une vidéo**
+
+`<video src="sintel.webm"></video>`
+
+les attributs intéressants : 
+
+- `poster`  : image à afficher à la place de la vidéo tant que celle-ci n'est pas lancée.     
+- `controls`  : pour ajouter les boutons « Lecture », « Pause » et la barre de défilement.     
+- `width`  : pour modifier la largeur de la vidéo.    
+- `height`  : pour modifier la hauteur de la vidéo.    
+- `loop`  : la vidéo sera jouée en boucle.    
+- `autoplay`  : la vidéo sera jouée dès le chargement de la page.    
+
