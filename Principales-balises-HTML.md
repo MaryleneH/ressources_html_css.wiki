@@ -63,5 +63,17 @@ On peut également ajouter une ligne d'en-tête -  grâce à la balise `<th>``</
 
 `<caption>``</caption>` : balise pour ajouter un titre au tableau. Avec la propriété `CSS` `caption-side`, il est possible de préciser le positionnement du titre.     
 
+Pour construire des tableaux plus complexes, il est possible de diviser le tableau en trois parties :     
+- l'en-tête que l'on définira grâce à la balise `<thead></thead>`    
+- le corps du tableau (le centre) défini grâce à la balise `<tbody></tbody>`    
+-  le pied du tableau défini par la balise `<tfoot></tfoot>`    
+
+Même si cela est déroutant, il est conseillé d'écrire ces balises dans l'ordre suivant :    
+- `<thead></thead>`    
+- `<tfoot></tfoot>`    
+et      
+- `<tbody></tbody>`    
+
+Enfin, il est possible de fusionner des cellules d'un tableau.     
 
 
