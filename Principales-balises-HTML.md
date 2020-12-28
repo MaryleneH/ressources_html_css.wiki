@@ -104,8 +104,10 @@ Attribut `autofocus` pour que le curseur soit directement dans un champ au charg
 Attribut `required` oblige le visiteur à remplir le champ avant envoi du formulaire.  
 
 **Pour faire un button** : `<input type = submit>envoyer</input>` 
-  
 
 
+***
 
+ 
+## Ajouter l'audio et la vidéo   
 
