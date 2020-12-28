@@ -111,3 +111,10 @@ Attribut `required` oblige le visiteur à remplir le champ avant envoi du formul
  
 ## Ajouter l'audio et la vidéo   
 
+![bitmoji](https://sdk.bitmoji.com/render/panel/0590ca28-a5f5-4b5d-8c01-8c0492cf834f-34d99585-49cf-4ff1-bdce-ee4ee11dd208-v1.png?transparent=1&palette=1&width=246)
+
+C'est l'une des choses très appréciées en `HTML5` : la possibilité d'utiliser des balises pour ajouter de l'audio ou de la vidéo (et donc de ne pas passer par un plug-in Flash par exemple).   
+
+Les balises importantes :    
+- `<audio></audio>` : pour ajouter une ressource audio    
+- `<video></video>`: pour une ressource vidéo    
