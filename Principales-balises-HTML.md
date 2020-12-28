@@ -57,6 +57,11 @@ La balise `<table>` `</table> ` est la principale balise - puisqu'elle permet d'
 `<tr>``</tr>` indique le début de la ligne d'un tableau.   
 `<td>` `</td>` indique le début et la fin d'une cellule.   
 En `HTML`, un tableau se construit en ligne puis en indiquant le contenu des différentes cellules.   
-Pour mettre en forme le tableau, cela se fait grâce aux propriétés CSS.   
+Pour mettre en forme le tableau, cela se fait grâce aux propriétés CSS.     
+
+On peut également ajouter une ligne d'en-tête -  grâce à la balise `<th>``</th>`    
+
+`<caption>``</caption>` : balise pour ajouter un titre au tableau. Avec la propriété `CSS` `caption-side`, il est possible de préciser le positionnement du titre.     
+
 
 
