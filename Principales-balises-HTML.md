@@ -95,4 +95,17 @@ Quelques attributs intéressants :
 - `maxlength`pour indiquer le nombre de caractères maximum    
 - `placeholder` pour indiquer en grisé un exemple de champ de saisie    
 - `value` pour mettre une valeur par défaut     
+- `type`: `email` (pour indiquer qu'il faut renseigner un e-mail 📧 ), `url` (pour indiquer qu'il faut renseigner un e-mail), `tel`(pour un numéro de téléphone), `number`(un nombre - on peut y ajouter les attributs `min` et `max` et `step`.) , `range` (un curseur pour sélectionner un nombre), `color` (sélectionner une couleur), `date`(sélectionner une date). `search` (champ de recherche). `checkbox` (pour une boîte à cocher - avec l'attribut `ckecked`), `radio` (bouton radio)    
+
+balise `<select></select>` pour une liste déroulante.     
+balise `<fieldset></fieldset>
+
+Attribut `autofocus` pour que le curseur soit directement dans un champ au chargement de la page.    
+Attribut `required` oblige le visiteur à remplir le champ avant envoi du formulaire.  
+
+**Pour faire un button** : `<input type = submit>envoyer</input>` 
+  
+
+
+
 
