@@ -51,7 +51,7 @@ Depuis HTML5, la balise figure permet également d'afficher une image. (voir dan
 
 ## Créer des tableaux   
 
-En `HTML`, il est possible de créer des tableaux simples ou complexes.    
+En `HTML`, il est possible de créer des tableaux simples ou complexes. 🔡 🧮    
 La balise `<table>` `</table> ` est la principale balise - puisqu'elle permet d'indiquer le début et la fin du tableau.     
 
 `<tr>``</tr>` indique le début de la ligne d'un tableau.   
