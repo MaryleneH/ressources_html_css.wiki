@@ -54,14 +54,14 @@ Depuis HTML5, la balise figure permet également d'afficher une image. (voir dan
 En `HTML`, il est possible de créer des **tableaux simples ou complexes**. 🔡 🧮    
 La balise `<table>` `</table> ` est la principale balise - puisqu'elle permet d'indiquer le début et la fin du tableau.     
 
-`<tr>``</tr>` indique le début de la ligne d'un tableau.   
+`<tr>` `</tr>` indique le début de la ligne d'un tableau.   
 `<td>` `</td>` indique le début et la fin d'une cellule.   
 En `HTML`, un tableau se construit en ligne puis en indiquant le contenu des différentes cellules.   
 Pour mettre en forme le tableau, cela se fait grâce aux propriétés CSS.     
 
-On peut également ajouter une ligne d'en-tête -  grâce à la balise `<th>``</th>`    
+On peut également ajouter une ligne d'en-tête -  grâce à la balise `<th>` `</th>`    
 
-`<caption>``</caption>` : balise pour ajouter un titre au tableau. Avec la propriété `CSS` `caption-side`, il est possible de préciser le positionnement du titre.     
+`<caption>` `</caption>` : balise pour ajouter un titre au tableau. Avec la propriété `CSS` `caption-side`, il est possible de préciser le positionnement du titre.     
 
 Pour construire des tableaux plus complexes, il est possible de diviser le tableau en trois parties :     
 - l'en-tête que l'on définira grâce à la balise `<thead></thead>`    
@@ -80,5 +80,18 @@ Pour cela, il suffit d'utiliser un attribut de la balise `<td></td>`
 - pour la fusion de lignes, on utilise l'attribut `rowspan`    
 
 
+***
 
+
+
+## Créer des formulaires    
+
+La balise `<form></form>` permet de définir un formulaire.    
+On peut définir un champ de saisie grâce à la balise `<input></input>`    
+Quelques attributs intéressants :     
+- `name` (pour utiliser pour un traitement php par exemple   
+- `id` pour lier à la balise `<label></label>` (permet d'ajouter un titre au champ de saisie
+- `maxlength`pour indiquer le nombre de caractères maximum    
+- `placeholder` pour indiquer en grisé un exemple de champ de saisie    
+- `value`pour mettre une valeur par défaut     
 
