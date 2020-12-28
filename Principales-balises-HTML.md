@@ -125,7 +125,7 @@ _Quelques principes simples à retenir :_
 **Les formats vidéo** composé de  3 éléments (un format conteneur : MP4, AVI ..., un codec audio : MP3, AAC, OGG..., un codec vidéo : H.264, Ogg Theora ...)    
 Pour convertir un format vidéo --> [Miro Video](http://www.mirovideoconverter.com/)  
 
-**Pour l'audio **    
+**Pour l'audio**    
 
 `<audio src="musique.mp3"></audio>` 
   
