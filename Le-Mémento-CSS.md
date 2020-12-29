@@ -6,6 +6,8 @@ Le site [CanIuse.com](https://www.caniuse.com/) permet d'obtenir la liste des ex
 
 ## Le CSS, ou est-ce que cela s'écrit ?
 
+![bitmoji](https://sdk.bitmoji.com/render/panel/ded21d24-cb38-4e67-862b-4fcb8201f661-34d99585-49cf-4ff1-bdce-ee4ee11dd208-v1.png?transparent=1&palette=1&width=246)
+
 On peut écrire du CSS : 
 
 * Dans un fichier `.css` (c'est la méthode recommandée car plus simple à maintenir)      
@@ -15,8 +17,14 @@ On peut écrire du CSS :
 
 ## Choisir des fonts sympas   
 
+![bitmoji](https://sdk.bitmoji.com/render/panel/78048204-cb40-44e7-ace4-a0064c4af63f-34d99585-49cf-4ff1-bdce-ee4ee11dd208-v1.png?transparent=1&palette=1&width=246)
+
 Plusieurs sites :   
 * [Fontsquirrel](https://www.fontsquirrel.com/)   
 * [DaFont](https://www.dafont.com/fr/)   
 
+
+***
+
+## Le responsive design avec les Media Queries
 
