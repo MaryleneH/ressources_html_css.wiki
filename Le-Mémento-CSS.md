@@ -28,3 +28,13 @@ Plusieurs sites :
 
 ## Le responsive design avec les Media Queries
 
+Règles à appliquer pour changer le design d'un site afin qu'il s'adapte aux différentes tailles d'écran. Les Media Queries font partie des nouveautés de `CSS3`. Les Media Queries ne concernent pas que la résolution d'écran. On peut changer l'apparence d'un site en fonction du type d'écran, le nombre de couleurs, l'orientation de l'écran etc.    
+
+**Appliquer une Media Query**    
+- en chargeant une feuille de style `.css` différentes selon une condition (ex si la résolution de l'écran est inférieure à tant de px, charge le fichier `style_resolution.css`).    
+- en ecrivant la règle directement dans un seul fichier `.css`    
+
+1. Pour charger une feuille différente    
+`<link rel="stylesheet" media="screen and (max-width: 1280px)" href="petite_resolution.css" />`     
+
+2. Chargement des règles directement dans la feuille `.css`    
