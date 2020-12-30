@@ -38,3 +38,38 @@ Règles à appliquer pour changer le design d'un site afin qu'il s'adapte aux di
 `<link rel="stylesheet" media="screen and (max-width: 1280px)" href="petite_resolution.css" />`     
 
 2. Chargement des règles directement dans la feuille `.css`    
+
+
+**Les règles disponibles**     
+
+De nombreuses règles permettent de construire des Media Queries. Voici une première liste :    
+- `color`: gestion de la couleur (bits/pixels)    
+- `heigth` : hauteur de la zone d'affichage    
+- `width` : largeur de la zone d'affichage    
+- `device-heigth` et `device-width` : hauteur et largeur du périphérique    
+- `orientation` : orientation du périphérique (paysage ou portrait)    
+- `media`: type d'écran de sortie (`screen` : écran classique, `handheld` : périphérique mobile, `print` : impression, `tv`: télévision, `projection` : projecteur, `all` : tout type d'écran.)    
+
+Toutes ces règles peuvent être combinées grâce aux mots clés suivants :     
+- `only` : uniquement    
+- `and` : et    
+- `not` : non      
+
+Exemple :    
+`/* Paragraphes en bleu par défaut */`       
+`p`    
+`{`    
+    `color: blue;`    
+`}`
+
+`/* Nouvelles règles si la fenêtre fait au plus 1024px de large */`     
+`@media screen and (max-width: 1024px)`    
+`{`    
+    `p`
+    `{`     
+        `color: red;` 
+        `background-color: black;`   
+        `font-size: 1.2em;`   
+    `}`    
+`}`    
+
